@@ -1,0 +1,31 @@
+{
+  "kind": "lab2",
+  "version": "3.0",
+  "files": {
+    "config.json": "7b09444f89fbfdf957498a9cbd4e660dfda481fecaedaef08b585d19853413b2",
+    "data/dev/corpus.jsonl": "11d03c09cc6fe841c328680a19f350a1155c8f7678329bd7f76413523313d76e",
+    "data/dev/qrels.csv": "d773e54a320451db4168d314090f3acea33c6c8ebefa3ea688db68e136e9b89e",
+    "data/dev/queries.jsonl": "e70c7b7abe3cc489b9d47092f31fbf00c416a2eaec7ecc192d31217ca32bd5f3",
+    "data/origem_v2.json": "f8f10c8305e26279d21ba617be4b3243b5064a3e5f5ef4b150c1b51e586bafaf",
+    "data/SOURCE_DATASET_CARD.md": "0c254e7f764673c07cdcb81c58d721264df09f25ebda791381de49cd18be465c",
+    "docker-compose.yml": "587b0ecd657e62e368ea2d24bdbcba9cf31216ed2571554bf52b1e278083f21d",
+    "docs/CONTRATOS_E_METRICAS.md": "a2370a4b349ed80cd24c416e935a5975ee9afb351f698faf8d820d446cea5c93",
+    "docs/FONTES.md": "f49a3d699b19f9c40df0696281a812921178d959a1cb9559853dfc33eeb6e293",
+    "LICENSE_CODE.txt": "1126322e2cc8d165adc4c792eeb195717de2bcc7b39be1ce77959d78e87ef685",
+    "notebooks/00_Ambiente.ipynb": "ceaa0c60aa8d5d533c7a3a585bc43b72d2403b9c4ee032be52856f6c873a99b6",
+    "notebooks/01_Fase2_Semantico.ipynb": "0690e329f923913ac79c237054cfb9840b70851ff23b82bd149a4e96ab90bc35",
+    "NOTICE.md": "c507c6da32f0d54dcf96fe12c524eb5fbacba1ffbdfd81d337618644b86aa908",
+    "os_retrieval.py": "aeba2381162257b16cbb9a77c547f460c3688b56c2cfe8193e2e6d772d53b475",
+    "requirements-neural.txt": "5ec0a41ca884f4726fe6eb70c2e77894529484d8bdacfa556b30cabdbbc9a92e",
+    "requirements.txt": "b18938eae3cb9bb32b3e29bc1d6cb0dc9539af07b705b6d422febbe218ecfce5",
+    "ri_core.py": "5b291dca3bbaca43c22c66bf98169f0815085dad186c6b25308d1eebcf8eb978",
+    "ri_workflow.py": "cf7d3bfcdc719cb22dfa6dc1a495b8d03a9d3dcf5a741f267cb281c1da36c53b",
+    "starter/config.json": "b99f0ee5c36d0f9d795af2f6fbc2c106285866598c13d4287f7b87aaa77c4022",
+    "starter/README_EQUIPE_FASE2.md": "b6bfb879913e3c7ad29979c84415a7fa5ac75d0d2ea33141cf981028ab1450df",
+    "starter/requirements-extra.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "starter/run.py": "ec54a940aa6f50f487053f96ec52a9eaa504a59fbe9839f4bf431d8a10b79199",
+    "starter/strategies.py": "3c465772f13348ad6d492df50c1632d026a61b7fdc96921acf08c9d7f501117d",
+    "verify_submission.py": "d74889e545e81f6bac6e6846128ca605416cab82545c0281adcfdd3e2bbb53c6",
+    "README.md": "f0bafe7d91c387d3de06816c36ae3446a7c1f4e611f06242ba86b06872bd5af6"
+  }
+}
