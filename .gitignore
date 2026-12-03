@@ -2,3 +2,6 @@ venvLab/
 .venv/
 __pycache__/
 *.pyc
+.ipynb_checkpoints/
+.Rhistory
+lab_ri_opensearch_fase_02/resultados/
